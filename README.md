@@ -46,6 +46,8 @@ Downloads and checksums: <https://trees.dosaygo.com/downloads.html>
 To try replay, open the [Apollo Program sample collection](https://trees.dosaygo.com/collections/apollo-program.tdf)
 in the free Tree Player.
 
+Try the [TDF capture recipes](https://github.com/DO-SAY-GO/tdf-capture-recipes) for pricing pages, documentation, disputes and sharing.
+
 ## From dn to TDF
 
 dn intercepted responses inside Chrome's own fetch cycle over the Chrome
