@@ -1,6 +1,6 @@
 # 🌳 TDF — Tree Document Format, by DOSAYGO
 
-Tree Grower captures web pages into portable TDF archives for researchers and teams preserving web evidence. Grower is $60 every two years for up to three activations; Tree Player is free. [Buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-readme?to=buy).
+Tree Grower captures web pages into portable TDF archives for researchers and teams preserving web evidence. Grower is $60 every two years for up to three activations, with a free 30-day trial for one computer and no card required; Tree Player is free. [Try or buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-readme?to=buy).
 
 > [!IMPORTANT]
 > **DownloadNet (dn) has grown into something new.** The CDP-based archiver
