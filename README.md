@@ -12,7 +12,7 @@ Tree Grower captures web pages into portable TDF archives for researchers and te
 > section below. This repository is the public home of TDF and the historical
 > archive of DownloadNet.
 
-**Website & downloads:** <https://trees.dosaygo.com> · **Contact:** <trees@dosaygo.com>
+**Website & downloads:** <https://trees.dosaygo.com/go/gh-tdf-readme-site?to=downloads> · **Contact:** <trees@dosaygo.com>
 
 ## What is TDF?
 
