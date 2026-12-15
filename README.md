@@ -1,6 +1,6 @@
 # 🌳 TDF — Tree Document Format, by DOSAYGO
 
-Tree Grower captures web pages into portable TDF archives for researchers and teams preserving web evidence. Grower is $60 every two years for up to three activations; Tree Player is free. [Buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-readme?to=buy).
+Tree Grower captures web pages into portable TDF archives for researchers and teams preserving web evidence. Grower is $99 every two years for up to three activations; Tree Player is free. [Buy Tree Grower](https://trees.dosaygo.com/go/gh-tdf-readme?to=buy).
 
 > [!IMPORTANT]
 > **DownloadNet (dn) has grown into something new.** The CDP-based archiver
@@ -22,7 +22,7 @@ cloud, no re-fetching.
 
 | App | What it does | License |
 |---|---|---|
-| **Tree Grower** 🌱 | Captures web resources into `.tdf` archives while you browse. | $60 every two years, up to three activations. |
+| **Tree Grower** 🌱 | Captures web resources into `.tdf` archives while you browse. | $99 every two years, up to three activations. |
 | **Tree Player** 🌳 | Opens and replays `.tdf` archives from disk. | Free to download and use. |
 
 
@@ -74,7 +74,7 @@ Safari support is on the roadmap, pending Apple shipping the WebDriver BiDi
 ## Licensing
 
 The TDF apps are **closed-source, proprietary software** — see
-[LICENSE](LICENSE). Grower is $60 every two years with up to three activations
+[LICENSE](LICENSE). Grower is $99 every two years with up to three activations
 and updates while subscribed. Tree Player is free. Full details:
 <https://trees.dosaygo.com/license.html> and
 <https://trees.dosaygo.com/terms.html>.
